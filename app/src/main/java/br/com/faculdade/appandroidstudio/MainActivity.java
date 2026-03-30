@@ -1,9 +1,12 @@
 package br.com.faculdade.appandroidstudio;
 
-import androidx.appcompat.app.AppCompatActivity;
-
 import android.os.Bundle;
 
+import androidx.appcompat.app.AppCompatActivity;
+
+/**
+ * Ponto de entrada visual após autenticação (fluxo vindo de {@link TelaPrincipal}).
+ */
 public class MainActivity extends AppCompatActivity {
 
     @Override

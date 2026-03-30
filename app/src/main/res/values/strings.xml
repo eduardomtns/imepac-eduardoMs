@@ -1,6 +1,16 @@
 <resources>
-    <string name="app_name">App Android Studio</string>
-    <string name="entrar">Acessar</string>
-    <string name="text_cadastro">Crie sua conta</string>
-    <string name="title_cadastro">Cadastrar-se</string>
+    <string name="app_name">Minha Conta Local</string>
+    <string name="entrar">Entrar na conta</string>
+    <string name="text_cadastro">Ainda não tem cadastro?</string>
+    <string name="title_cadastro">Nova conta</string>
+    <string name="login_headline">Olá de novo</string>
+    <string name="hint_mail">Seu e-mail</string>
+    <string name="hint_pass">Sua senha</string>
+    <string name="hint_full_name">Como podemos te chamar?</string>
+    <string name="register_cta">Registrar</string>
+    <string name="profile_continue">Ir para o início</string>
+    <string name="profile_sign_out">Encerrar sessão</string>
+    <string name="home_tagline">Você está dentro. Explore o app à vontade.</string>
+    <string name="content_desc_logo">Logotipo do aplicativo</string>
+    <string name="content_desc_avatar">Ilustração de perfil</string>
 </resources>

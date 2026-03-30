@@ -9,62 +9,64 @@
 
     <ImageView
         android:id="@+id/logo"
-        android:layout_width="140dp"
-        android:layout_height="140dp"
+        android:layout_width="@dimen/auth_logo_width"
+        android:layout_height="@dimen/auth_logo_height"
+        android:layout_marginTop="@dimen/auth_title_top"
+        android:contentDescription="@string/content_desc_logo"
         android:src="@drawable/logo"
-        android:contentDescription="@string/app_name"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        android:layout_marginTop="48dp" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
         android:id="@+id/title_login"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Bem-vindo"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30sp"
+        android:layout_marginStart="@dimen/auth_edge_inset"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="@dimen/auth_edge_inset"
+        android:fontFamily="sans-serif-medium"
         android:gravity="center"
-        android:fontFamily="serif"
-        android:layout_marginStart="28dp"
-        android:layout_marginEnd="28dp"
-        app:layout_constraintTop_toBottomOf="@id/logo"
+        android:text="@string/login_headline"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/logo" />
 
     <View
         android:id="@+id/containerComponents"
-        style="@style/containerComponents"
+        style="@style/AuthFormPanel"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/title_login" />
 
     <EditText
         android:id="@+id/edit_email"
-        style="@style/Edit_Text"
-        android:layout_marginStart="50dp"
-        android:layout_marginTop="28dp"
-        android:layout_marginEnd="50dp"
+        style="@style/AuthInputField"
+        android:layout_marginStart="@dimen/auth_field_inset_outer"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_outer"
         android:drawableStart="@drawable/ic_email"
-        android:drawableEnd="@null"
-        android:hint="E-mail"
+        android:drawablePadding="12dp"
+        android:hint="@string/hint_mail"
         android:inputType="textEmailAddress"
+        android:importantForAutofill="yes"
         app:layout_constraintEnd_toEndOf="@id/containerComponents"
-        app:layout_constraintHorizontal_bias="0.0"
-        app:layout_constraintStart_toStartOf="@+id/containerComponents"
+        app:layout_constraintStart_toStartOf="@id/containerComponents"
         app:layout_constraintTop_toTopOf="@id/containerComponents" />
 
     <EditText
         android:id="@+id/edit_senha"
-        style="@style/Edit_Text"
-        android:layout_marginStart="50dp"
-        android:layout_marginTop="18dp"
-        android:layout_marginEnd="50dp"
-        android:drawableStart="@null"
+        style="@style/AuthInputField"
+        android:layout_marginStart="@dimen/auth_field_inset_outer"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_outer"
         android:drawableEnd="@drawable/ic_eye"
-        android:hint="Senha"
+        android:drawablePadding="12dp"
+        android:hint="@string/hint_pass"
+        android:importantForAutofill="yes"
         android:inputType="textPassword"
         app:layout_constraintEnd_toEndOf="@id/containerComponents"
         app:layout_constraintStart_toStartOf="@id/containerComponents"
@@ -72,10 +74,10 @@
 
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/bt_entrar"
-        style="@style/Button"
-        android:layout_marginStart="38dp"
-        android:layout_marginTop="22dp"
-        android:layout_marginEnd="38dp"
+        style="@style/AuthPrimaryButton"
+        android:layout_marginStart="@dimen/auth_field_inset_inner"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_inner"
         android:text="@string/entrar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -85,27 +87,25 @@
         android:id="@+id/progressbar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:indeterminateTint="@color/blueregata"
         android:visibility="invisible"
-        android:indeterminateTint="@color/white"
-        android:layout_marginTop="12dp"
-        app:layout_constraintTop_toBottomOf="@id/bt_entrar"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintBottom_toTopOf="@id/text_tela_cadastro"
-        android:layout_marginBottom="16dp" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bt_entrar" />
 
     <TextView
         android:id="@+id/text_tela_cadastro"
+        style="@style/AuthLinkLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="36dp"
+        android:padding="8dp"
         android:text="@string/text_cadastro"
-        android:textSize="16sp"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:fontFamily="sans-serif"
-        android:layout_marginBottom="40dp"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

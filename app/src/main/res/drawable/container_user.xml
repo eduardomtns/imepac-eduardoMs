@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Sombra -->
-    <item android:left="0dp" android:top="8dp" android:right="0dp" android:bottom="0dp">
+    <item
+        android:bottom="0dp"
+        android:left="0dp"
+        android:right="0dp"
+        android:top="6dp">
         <shape>
-            <solid android:color="#33000000"/>
-            <corners android:radius="90dp"/>
+            <solid android:color="@color/shadow_layer" />
+            <corners android:radius="999dp" />
         </shape>
     </item>
 
-    <!-- Card circular -->
     <item>
         <shape>
             <gradient
-                android:startColor="@color/blueregata"
-                android:centerColor="@color/bluepool"
+                android:angle="200"
                 android:endColor="@color/bluedouble1"
-                android:angle="120"/>
-            <corners android:radius="90dp"/>
-            <stroke android:width="2dp" android:color="@color/white"/>
+                android:startColor="@color/bluedouble2"
+                android:type="linear" />
+            <corners android:radius="999dp" />
+            <stroke
+                android:width="3dp"
+                android:color="@color/bluepool" />
         </shape>
     </item>
 </layer-list>

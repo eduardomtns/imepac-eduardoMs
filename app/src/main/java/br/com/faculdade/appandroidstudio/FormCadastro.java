@@ -1,14 +1,14 @@
 package br.com.faculdade.appandroidstudio;
 
-import androidx.annotation.NonNull;
-import androidx.appcompat.app.AppCompatActivity;
-
 import android.graphics.Color;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.OnFailureListener;
@@ -20,122 +20,120 @@ import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException;
 import com.google.firebase.auth.FirebaseAuthUserCollisionException;
 import com.google.firebase.auth.FirebaseAuthWeakPasswordException;
+import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.firestore.DocumentReference;
 import com.google.firebase.firestore.FirebaseFirestore;
 
 import java.util.HashMap;
-import java.util.Map;
 
 public class FormCadastro extends AppCompatActivity {
 
-    private EditText edit_nome,edit_email,edit_senha;
-    private Button bt_cadastrar;
-    private static final String MSG_CAMPOS_VAZIOS = "Preencha todos os campos";
-    private static final String MSG_CADASTRO_OK = "Cadastro realizado com sucesso";
-
-    String usuarioID;
+    private static final String TAG_FIRESTORE_OK = "CadastroFirestore";
+    private static final String TAG_FIRESTORE_ERR = "CadastroFirestoreErr";
+    private static final String SNACK_FILL = "Preencha todos os campos";
+    private static final String SNACK_OK = "Cadastro realizado com sucesso";
+    private EditText nameField;
+    private EditText emailField;
+    private EditText passwordField;
+    private Button registerButton;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_form_cadastro);
-
-        iniciarComponentes();
-        setupListeners();
+        resolveViews();
+        bindUiEvents();
     }
 
-    private void setupListeners() {
-        bt_cadastrar.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
+    private void resolveViews() {
+        nameField = findViewById(R.id.edit_nome);
+        emailField = findViewById(R.id.edit_email);
+        passwordField = findViewById(R.id.edit_senha);
+        registerButton = findViewById(R.id.bt_cadastrar);
+    }
 
-                String nome = edit_nome.getText().toString();
-                String email = edit_email.getText().toString();
-                String senha = edit_senha.getText().toString();
-
-                if (nome.isEmpty() || email.isEmpty() || senha.isEmpty()) {
-                    mostrarSnackbar(v, MSG_CAMPOS_VAZIOS);
-                } else {
-                    cadastrarUsuario(v);
-                }
+    private void bindUiEvents() {
+        registerButton.setOnClickListener(v -> {
+            String displayName = readTrimmed(nameField);
+            String mail = readTrimmed(emailField);
+            String secret = readTrimmed(passwordField);
+            if (displayName.isEmpty() || mail.isEmpty() || secret.isEmpty()) {
+                flashShort(v, SNACK_FILL);
+                return;
             }
+            registerAccount(v, mail, secret, displayName);
         });
     }
 
-    private void mostrarSnackbar(View anchor, String texto) {
-        Snackbar snackbar = Snackbar.make(anchor, texto, Snackbar.LENGTH_SHORT);
-        snackbar.setBackgroundTint(Color.WHITE);
-        snackbar.setTextColor(Color.BLACK);
-        snackbar.show();
+    private static String readTrimmed(EditText field) {
+        CharSequence raw = field.getText();
+        return raw == null ? "" : raw.toString().trim();
     }
 
-    private void cadastrarUsuario(View v){
-
-        String email = edit_email.getText().toString();
-        String senha = edit_senha.getText().toString();
-
-        FirebaseAuth.getInstance().createUserWithEmailAndPassword(email,senha).addOnCompleteListener(new OnCompleteListener<AuthResult>() {
-            @Override
-            public void onComplete(@NonNull Task<AuthResult> task) {
-
-                if (task.isSuccessful()) {
-
-                    salvarDadosUsuario();
-
-                    mostrarSnackbar(v, MSG_CADASTRO_OK);
-                } else {
-                    String erro;
-                    try {
-                        throw task.getException();
-
-                    } catch (FirebaseAuthWeakPasswordException e) {
-                        erro = "Digite uma senha com no mínimo 6 caracteres";
-                    }catch (FirebaseAuthUserCollisionException e) {
-                        erro = "Esta conta já foi cadastrada";
-                    }catch (FirebaseAuthInvalidCredentialsException e){
-                        erro = "E-mail invalido";
-
-                    } catch (Exception e) {
-                        erro = "Erro ao cadastrar usuário";
+    private void registerAccount(View anchor, String mail, String secret, String displayName) {
+        FirebaseAuth.getInstance()
+                .createUserWithEmailAndPassword(mail, secret)
+                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
+                    @Override
+                    public void onComplete(@NonNull Task<AuthResult> task) {
+                        if (task.isSuccessful()) {
+                            pushDisplayNameToCloud(displayName);
+                            flashShort(anchor, SNACK_OK);
+                        } else {
+                            flashShort(anchor, describeAuthFailure(task.getException()));
+                        }
                     }
-                    mostrarSnackbar(v, erro);
-                }
-            }
-        });
+                });
     }
 
-    private void salvarDadosUsuario(){
-        String nome= edit_nome.getText().toString();
+    private void pushDisplayNameToCloud(String displayName) {
+        FirebaseUser signed = FirebaseAuth.getInstance().getCurrentUser();
+        if (signed == null) {
+            return;
+        }
+        HashMap<String, Object> row = new HashMap<>();
+        row.put("nome", displayName);
 
-        FirebaseFirestore db = FirebaseFirestore.getInstance();
+        DocumentReference doc = FirebaseFirestore.getInstance()
+                .collection("Usuarios")
+                .document(signed.getUid());
 
-        Map<String,Object> usuarios = new HashMap<>();
-        usuarios.put("nome",nome);
-
-        usuarioID = FirebaseAuth.getInstance().getCurrentUser().getUid();
-
-        DocumentReference documentReference = db.collection("Usuarios").document(usuarioID);
-        documentReference.set(usuarios).addOnSuccessListener(new OnSuccessListener<Void>() {
-            @Override
-            public void onSuccess(Void aVoid) {
-                Log.d("db","Secesso ao salvar os dados");
-            }
-        })
+        doc.set(row)
+                .addOnSuccessListener(new OnSuccessListener<Void>() {
+                    @Override
+                    public void onSuccess(Void unused) {
+                        Log.d(TAG_FIRESTORE_OK, "Documento gravado");
+                    }
+                })
                 .addOnFailureListener(new OnFailureListener() {
                     @Override
                     public void onFailure(@NonNull Exception e) {
-                        Log.d("db_error","Erro ao salvar os dados"+ e.toString());
+                        Log.e(TAG_FIRESTORE_ERR, "Falha ao gravar", e);
                     }
                 });
+    }
 
+    private static String describeAuthFailure(Exception raw) {
+        if (raw == null) {
+            return "Não foi possível concluir o cadastro";
         }
+        try {
+            throw raw;
+        } catch (FirebaseAuthWeakPasswordException e) {
+            return "Use pelo menos 6 caracteres na senha";
+        } catch (FirebaseAuthUserCollisionException e) {
+            return "Este e-mail já está em uso";
+        } catch (FirebaseAuthInvalidCredentialsException e) {
+            return "E-mail inválido";
+        } catch (Exception e) {
+            return "Não foi possível concluir o cadastro";
+        }
+    }
 
-
-    private void iniciarComponentes(){
-
-        edit_nome = findViewById(R.id.edit_nome);
-        edit_email = findViewById(R.id.edit_email);
-        edit_senha = findViewById(R.id.edit_senha);
-        bt_cadastrar = findViewById(R.id.bt_cadastrar);
+    private void flashShort(View anchor, String line) {
+        Snackbar bar = Snackbar.make(anchor, line, Snackbar.LENGTH_SHORT);
+        bar.setBackgroundTint(Color.WHITE);
+        bar.setTextColor(Color.BLACK);
+        bar.show();
     }
 }

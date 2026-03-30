@@ -1,17 +1,18 @@
 package br.com.faculdade.appandroidstudio;
 
-import androidx.annotation.NonNull;
-import androidx.appcompat.app.AppCompatActivity;
-
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.os.Handler;
+import android.os.Looper;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ProgressBar;
 import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
@@ -20,87 +21,79 @@ import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
 
 public class FormLogin extends AppCompatActivity {
-
-    private TextView text_tela_cadastro;
-    private EditText edit_email, edit_senha;
-    private Button bt_entrar;
-    private ProgressBar progressbar;
-    private static final String MSG_CAMPOS_VAZIOS = "Preencha todos os campos";
-
+    private static final long DELAY_BEFORE_HOME_MS = 3000L;
+    private static final String SNACK_EMPTY = "Preencha todos os campos";
+    private final Handler uiHandler = new Handler(Looper.getMainLooper());
+    private final Runnable goToProfile = this::openProfileActivity;
+    private TextView registerLink;
+    private EditText emailField;
+    private EditText passwordField;
+    private Button submitButton;
+    private ProgressBar loadingIndicator;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_form_login);
-
-        iniciarComponentes();
-        setupListeners();
-
+        resolveViews();
+        bindUiEvents();
     }
 
-    private void setupListeners() {
-        text_tela_cadastro.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(FormLogin.this, FormCadastro.class);
-                startActivity(intent);
+    @Override
+    protected void onDestroy() {
+        uiHandler.removeCallbacks(goToProfile);
+        super.onDestroy();
+    }
+
+    private void resolveViews() {
+        registerLink = findViewById(R.id.text_tela_cadastro);
+        emailField = findViewById(R.id.edit_email);
+        passwordField = findViewById(R.id.edit_senha);
+        submitButton = findViewById(R.id.bt_entrar);
+        loadingIndicator = findViewById(R.id.progressbar);
+    }
+
+    private void bindUiEvents() {
+        registerLink.setOnClickListener(v ->
+                startActivity(new Intent(FormLogin.this, FormCadastro.class)));
+
+        submitButton.setOnClickListener(v -> {
+            CharSequence mail = emailField.getText();
+            CharSequence secret = passwordField.getText();
+            if (mail == null || secret == null || mail.length() == 0 || secret.length() == 0) {
+                flashMessage(v, SNACK_EMPTY);
+                return;
             }
-        });
-
-        bt_entrar.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String email = edit_email.getText().toString();
-                String senha = edit_senha.getText().toString();
-
-                if (email.isEmpty() || senha.isEmpty()) {
-                    exibirMensagemSnackbar(v, MSG_CAMPOS_VAZIOS);
-                } else {
-                    autenticarUsuario();
-                }
-            }
+            attemptSignIn();
         });
     }
 
-    private void exibirMensagemSnackbar(View anchor, String mensagem) {
-        Snackbar snackbar = Snackbar.make(anchor, mensagem, Snackbar.LENGTH_SHORT);
-        snackbar.setBackgroundTint(Color.WHITE);
-        snackbar.setTextColor(Color.BLACK);
-        snackbar.show();
-    }
+    private void attemptSignIn() {
+        String mail = emailField.getText().toString();
+        String secret = passwordField.getText().toString();
 
-    private void autenticarUsuario() {
-        String email = edit_email.getText().toString();
-        String senha = edit_senha.getText().toString();
-
-        FirebaseAuth.getInstance().signInWithEmailAndPassword(email,senha).addOnCompleteListener(new OnCompleteListener<AuthResult>() {
+        FirebaseAuth auth = FirebaseAuth.getInstance();
+        auth.signInWithEmailAndPassword(mail, secret).addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
             @Override
             public void onComplete(@NonNull Task<AuthResult> task) {
-                if (task.isSuccessful()){
-                    progressbar.setVisibility(View.VISIBLE);
-
-                    new Handler().postDelayed(new Runnable() {
-                        @Override
-                        public void run() {
-                            abrirTelaPrincipal();
-                        }
-                    }, 3000);
+                if (!task.isSuccessful()) {
+                    return;
                 }
+                loadingIndicator.setVisibility(View.VISIBLE);
+                uiHandler.postDelayed(goToProfile, DELAY_BEFORE_HOME_MS);
             }
         });
     }
 
-    private void abrirTelaPrincipal(){
-        Intent intent = new Intent(FormLogin.this,TelaPrincipal.class);
-        startActivity(intent);
+    private void openProfileActivity() {
+        startActivity(new Intent(FormLogin.this, TelaPrincipal.class));
         finish();
     }
 
-    private void iniciarComponentes(){
-        text_tela_cadastro = findViewById(R.id.text_tela_cadastro);
-        edit_email = findViewById(R.id.edit_email);
-        edit_senha = findViewById(R.id.edit_senha);
-        bt_entrar = findViewById(R.id.bt_entrar);
-        progressbar = findViewById(R.id.progressbar);
+    private void flashMessage(View anchor, String line) {
+        Snackbar bar = Snackbar.make(anchor, line, Snackbar.LENGTH_SHORT);
+        bar.setBackgroundTint(Color.WHITE);
+        bar.setTextColor(Color.BLACK);
+        bar.show();
     }
 }

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".FormLogin">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="@dimen/auth_logo_width"
+        android:layout_height="@dimen/auth_logo_height"
+        android:layout_marginTop="@dimen/auth_title_top"
+        android:contentDescription="@string/content_desc_logo"
+        android:src="@drawable/logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/title_login"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/auth_edge_inset"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="@dimen/auth_edge_inset"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="@string/login_headline"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logo" />
+
+    <View
+        android:id="@+id/containerComponents"
+        style="@style/AuthFormPanel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title_login" />
+
+    <EditText
+        android:id="@+id/edit_email"
+        style="@style/AuthInputField"
+        android:layout_marginStart="@dimen/auth_field_inset_outer"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_outer"
+        android:drawableStart="@drawable/ic_email"
+        android:drawablePadding="12dp"
+        android:hint="@string/hint_mail"
+        android:inputType="textEmailAddress"
+        android:importantForAutofill="yes"
+        app:layout_constraintEnd_toEndOf="@id/containerComponents"
+        app:layout_constraintStart_toStartOf="@id/containerComponents"
+        app:layout_constraintTop_toTopOf="@id/containerComponents" />
+
+    <EditText
+        android:id="@+id/edit_senha"
+        style="@style/AuthInputField"
+        android:layout_marginStart="@dimen/auth_field_inset_outer"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_outer"
+        android:drawableEnd="@drawable/ic_eye"
+        android:drawablePadding="12dp"
+        android:hint="@string/hint_pass"
+        android:importantForAutofill="yes"
+        android:inputType="textPassword"
+        app:layout_constraintEnd_toEndOf="@id/containerComponents"
+        app:layout_constraintStart_toStartOf="@id/containerComponents"
+        app:layout_constraintTop_toBottomOf="@id/edit_email" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/bt_entrar"
+        style="@style/AuthPrimaryButton"
+        android:layout_marginStart="@dimen/auth_field_inset_inner"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="@dimen/auth_field_inset_inner"
+        android:text="@string/entrar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edit_senha" />
+
+    <ProgressBar
+        android:id="@+id/progressbar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:indeterminateTint="@color/blueregata"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/text_tela_cadastro"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bt_entrar" />
+
+    <TextView
+        android:id="@+id/text_tela_cadastro"
+        style="@style/AuthLinkLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="36dp"
+        android:padding="8dp"
+        android:text="@string/text_cadastro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF1C1917</color>
+    <color name="blue">#FF2DD4BF</color>
+    <color name="bluedouble">#FF0D9488</color>
+    <color name="bluedouble1">#FFD97757</color>
+    <color name="bluedouble2">#FF14B8A6</color>
+    <color name="bluedouble3">#FF44403C</color>
+    <color name="bluedouble4">#FFFBBF77</color>
+    <color name="bluepool">#FFE8B4A0</color>
+    <color name="blueregata">#FF5EEAD4</color>
+    <color name="gradient_bottom">#FF431407</color>
+    <color name="gradient_mid">#FF1C1917</color>
+    <color name="gradient_top">#FF134E4A</color>
+    <color name="hint_auth">#CCB8A99A</color>
+    <color name="shadow_layer">#40000000</color>
+    <color name="stroke_subtle">#66F8F5F0</color>
+    <color name="surface_card">#CC292524</color>
+    <color name="surface_field">#FF292524</color>
+    <color name="white">#FFF8F5F0</color>
+    <dimen name="auth_edge_inset">32dp</dimen>
+    <dimen name="auth_field_inset_inner">40dp</dimen>
+    <dimen name="auth_field_inset_outer">44dp</dimen>
+    <dimen name="auth_logo_height">124dp</dimen>
+    <dimen name="auth_logo_width">124dp</dimen>
+    <dimen name="auth_title_top">52dp</dimen>
+    <dimen name="main_logo_box">88dp</dimen>
+    <dimen name="profile_avatar_ring">168dp</dimen>
+    <dimen name="profile_header_height">188dp</dimen>
+    <string name="app_name">Minha Conta Local</string>
+    <string name="content_desc_avatar">Ilustração de perfil</string>
+    <string name="content_desc_logo">Logotipo do aplicativo</string>
+    <string name="entrar">Entrar na conta</string>
+    <string name="gcm_defaultSenderId" translatable="false">279054833520</string>
+    <string name="google_api_key" translatable="false">AIzaSyD8YUErQh1oBDeObADWcMv4MSZrv3hjyIk</string>
+    <string name="google_app_id" translatable="false">1:279054833520:android:a7645961dec791a2f621b5</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD8YUErQh1oBDeObADWcMv4MSZrv3hjyIk</string>
+    <string name="google_storage_bucket" translatable="false">app-android-studio-8a9d0.appspot.com</string>
+    <string name="hint_full_name">Como podemos te chamar?</string>
+    <string name="hint_mail">Seu e-mail</string>
+    <string name="hint_pass">Sua senha</string>
+    <string name="home_tagline">Você está dentro. Explore o app à vontade.</string>
+    <string name="login_headline">Olá de novo</string>
+    <string name="profile_continue">Ir para o início</string>
+    <string name="profile_sign_out">Encerrar sessão</string>
+    <string name="project_id" translatable="false">app-android-studio-8a9d0</string>
+    <string name="register_cta">Registrar</string>
+    <string name="text_cadastro">Ainda não tem cadastro?</string>
+    <string name="title_cadastro">Nova conta</string>
+    <style name="AuthFormPanel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">312dp</item>
+        <item name="android:background">@drawable/container_components</item>
+        <item name="android:layout_marginStart">@dimen/auth_edge_inset</item>
+        <item name="android:layout_marginEnd">@dimen/auth_edge_inset</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+    <style name="AuthInputField">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/edit_text</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:maxLength">72</item>
+        <item name="android:layout_marginStart">18dp</item>
+        <item name="android:layout_marginEnd">18dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/hint_auth</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="AuthLinkLabel">
+        <item name="android:textColor">@color/bluepool</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="AuthPrimaryButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/auth_edge_inset</item>
+        <item name="android:layout_marginEnd">@dimen/auth_edge_inset</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:background">@drawable/button</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Base.Theme.AppAndroidStudio" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bluedouble</item>
+        <item name="colorSecondary">@color/bluepool</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+    <style name="Button" parent="AuthPrimaryButton"/>
+    <style name="Edit_Text" parent="AuthInputField"/>
+    <style name="Link_Text" parent="AuthLinkLabel"/>
+    <style name="Theme.AppAndroidStudio" parent="Base.Theme.AppAndroidStudio">
+        <item name="colorPrimary">@color/bluedouble</item>
+        <item name="colorSecondary">@color/blueregata</item>
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/gradient_top</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+    <style name="containerComponents" parent="AuthFormPanel"/>
+</resources>

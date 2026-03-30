@@ -1,16 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Paleta rebrand (mantém os nomes para não quebrar referências existentes) -->
-    <color name="black">#FF0B1020</color>
-    <color name="white">#FFF8FAFF</color>
+    <!-- Identidade visual: base quente + acentos teal/coral (nomes legados para não quebrar referências) -->
+    <color name="black">#FF1C1917</color>
+    <color name="white">#FFF8F5F0</color>
 
-    <color name="blue">#FF7C3AED</color>
-    <color name="blueregata">#FFA78BFA</color>
-    <color name="bluepool">#FF22D3EE</color>
+    <color name="blue">#FF2DD4BF</color>
+    <color name="blueregata">#FF5EEAD4</color>
+    <color name="bluepool">#FFE8B4A0</color>
 
-    <color name="bluedouble">#FF4F46E5</color>
-    <color name="bluedouble1">#FF1D4ED8</color>
-    <color name="bluedouble2">#FF06B6D4</color>
-    <color name="bluedouble3">#FF312E81</color>
-    <color name="bluedouble4">#FF0EA5E9</color>
+    <color name="bluedouble">#FF0D9488</color>
+    <color name="bluedouble1">#FFD97757</color>
+    <color name="bluedouble2">#FF14B8A6</color>
+    <color name="bluedouble3">#FF44403C</color>
+    <color name="bluedouble4">#FFFBBF77</color>
+
+    <color name="gradient_top">#FF134E4A</color>
+    <color name="gradient_mid">#FF1C1917</color>
+    <color name="gradient_bottom">#FF431407</color>
+
+    <color name="surface_card">#CC292524</color>
+    <color name="surface_field">#FF292524</color>
+    <color name="stroke_subtle">#66F8F5F0</color>
+    <color name="hint_auth">#CCB8A99A</color>
+    <color name="shadow_layer">#40000000</color>
 </resources>

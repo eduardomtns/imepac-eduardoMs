@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-xhdpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-xhdpi/ic_user4.png"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-anydpi-v24_ic_user4.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-anydpi-v24/ic_user4.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\layout_activity_tela_principal.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\layout\\activity_tela_principal.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_background.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/background.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/layout_activity_form_cadastro.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/layout/activity_form_cadastro.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-hdpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-hdpi\\ic_user4.png"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-xxxhdpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-xxxhdpi/ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-mdpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-mdpi\\ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\layout_activity_form_cadastro.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\layout\\activity_form_cadastro.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-hdpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-hdpi/ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-ldpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-ldpi\\ic_user4.png"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_container_user.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/container_user.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_ic_boy.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/ic_boy.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-xxhdpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-xxhdpi\\ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_ic_boy.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\ic_boy.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/layout_activity_main.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_edit_text.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/edit_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_edit_text.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\edit_text.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_container_components.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/container_components.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_container_components.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\container_components.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_background.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\background.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-xhdpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-xhdpi\\ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-anydpi-v24_ic_user4.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-anydpi-v24\\ic_user4.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-xxhdpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-xxhdpi/ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_button_outline.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-ldpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-ldpi/ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable_button.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/drawable/button.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/layout_activity_tela_principal.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/layout/activity_tela_principal.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\layout_activity_form_login.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\layout\\activity_form_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_container_user.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\container_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable-xxxhdpi_ic_user4.png.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-pngs-34:\\drawable-xxxhdpi\\ic_user4.png"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_ic_eye.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\ic_eye.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\drawable_button.xml.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\drawable\\button.xml"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/drawable-mdpi_ic_user4.png.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-pngs-34:/drawable-mdpi/ic_user4.png"
+    },
+    {
+        "merged": "br.com.faculdade.appandroidstudio.app-merged_res-39:/layout_activity_form_login.xml.flat",
+        "source": "br.com.faculdade.appandroidstudio.app-main-41:/layout/activity_form_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-merged_res-39:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-41:\\mipmap-mdpi\\ic_launcher_round.webp"
+    }
+]

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="auth_logo_width">124dp</dimen>
+    <dimen name="auth_logo_height">124dp</dimen>
+    <dimen name="auth_edge_inset">32dp</dimen>
+    <dimen name="auth_field_inset_outer">44dp</dimen>
+    <dimen name="auth_field_inset_inner">40dp</dimen>
+    <dimen name="auth_title_top">52dp</dimen>
+    <dimen name="profile_avatar_ring">168dp</dimen>
+    <dimen name="profile_header_height">188dp</dimen>
+    <dimen name="main_logo_box">88dp</dimen>
+</resources>

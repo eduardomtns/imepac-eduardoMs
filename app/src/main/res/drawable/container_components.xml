@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Camada de sombra (simples) -->
-    <item android:left="0dp" android:top="6dp" android:right="0dp" android:bottom="0dp">
+    <item
+        android:bottom="0dp"
+        android:left="0dp"
+        android:right="0dp"
+        android:top="5dp">
         <shape>
-            <solid android:color="#33000000"/>
-            <corners android:radius="28dp"/>
+            <solid android:color="@color/shadow_layer" />
+            <corners android:radius="22dp" />
         </shape>
     </item>
 
-    <!-- Card base -->
     <item>
         <shape>
-            <solid android:color="#AA0F172A"/>
-            <corners android:radius="28dp"/>
-            <stroke android:width="1dp" android:color="@color/bluepool"/>
+            <solid android:color="@color/surface_card" />
+            <corners android:radius="22dp" />
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/stroke_subtle" />
         </shape>
     </item>
 </layer-list>
