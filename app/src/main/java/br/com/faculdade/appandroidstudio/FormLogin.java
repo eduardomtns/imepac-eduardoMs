@@ -3,8 +3,6 @@ package br.com.faculdade.appandroidstudio;
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
-import android.os.Handler;
-import android.os.Looper;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -19,12 +17,12 @@ import com.google.android.gms.tasks.Task;
 import com.google.android.material.snackbar.Snackbar;
 import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException;
+import com.google.firebase.auth.FirebaseAuthInvalidUserException;
 
 public class FormLogin extends AppCompatActivity {
-    private static final long DELAY_BEFORE_HOME_MS = 3000L;
     private static final String SNACK_EMPTY = "Preencha todos os campos";
-    private final Handler uiHandler = new Handler(Looper.getMainLooper());
-    private final Runnable goToProfile = this::openProfileActivity;
+    private static final String SNACK_GENERIC_FAIL = "Não foi possível entrar. Verifique seus dados.";
     private TextView registerLink;
     private EditText emailField;
     private EditText passwordField;
@@ -37,12 +35,6 @@ public class FormLogin extends AppCompatActivity {
         setContentView(R.layout.activity_form_login);
         resolveViews();
         bindUiEvents();
-    }
-
-    @Override
-    protected void onDestroy() {
-        uiHandler.removeCallbacks(goToProfile);
-        super.onDestroy();
     }
 
     private void resolveViews() {
@@ -58,36 +50,61 @@ public class FormLogin extends AppCompatActivity {
                 startActivity(new Intent(FormLogin.this, FormCadastro.class)));
 
         submitButton.setOnClickListener(v -> {
-            CharSequence mail = emailField.getText();
-            CharSequence secret = passwordField.getText();
-            if (mail == null || secret == null || mail.length() == 0 || secret.length() == 0) {
+            String mail = readTrimmed(emailField);
+            String secret = readTrimmed(passwordField);
+            if (mail.isEmpty() || secret.isEmpty()) {
                 flashMessage(v, SNACK_EMPTY);
                 return;
             }
-            attemptSignIn();
+            autenticarUsuario(v, mail, secret);
         });
     }
 
-    private void attemptSignIn() {
-        String mail = emailField.getText().toString();
-        String secret = passwordField.getText().toString();
+    private static String readTrimmed(EditText field) {
+        CharSequence raw = field.getText();
+        return raw == null ? "" : raw.toString().trim();
+    }
 
+    private void autenticarUsuario(View anchor, String mail, String secret) {
         FirebaseAuth auth = FirebaseAuth.getInstance();
-        auth.signInWithEmailAndPassword(mail, secret).addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
-            @Override
-            public void onComplete(@NonNull Task<AuthResult> task) {
-                if (!task.isSuccessful()) {
-                    return;
-                }
-                loadingIndicator.setVisibility(View.VISIBLE);
-                uiHandler.postDelayed(goToProfile, DELAY_BEFORE_HOME_MS);
-            }
-        });
+        submitButton.setEnabled(false);
+        loadingIndicator.setVisibility(View.VISIBLE);
+
+        auth.signInWithEmailAndPassword(mail, secret)
+                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
+                    @Override
+                    public void onComplete(@NonNull Task<AuthResult> task) {
+                        loadingIndicator.setVisibility(View.INVISIBLE);
+                        submitButton.setEnabled(true);
+
+                        if (task.isSuccessful()) {
+                            openProfileActivity();
+                            return;
+                        }
+
+                        flashMessage(anchor, describeLoginFailure(task.getException()));
+                    }
+                });
     }
 
     private void openProfileActivity() {
         startActivity(new Intent(FormLogin.this, TelaPrincipal.class));
         finish();
+    }
+
+    private static String describeLoginFailure(Exception raw) {
+        if (raw == null) {
+            return SNACK_GENERIC_FAIL;
+        }
+        try {
+            throw raw;
+        } catch (FirebaseAuthInvalidUserException e) {
+            return "Usuário não encontrado";
+        } catch (FirebaseAuthInvalidCredentialsException e) {
+            return "E-mail ou senha incorretos";
+        } catch (Exception e) {
+            return SNACK_GENERIC_FAIL;
+        }
     }
 
     private void flashMessage(View anchor, String line) {

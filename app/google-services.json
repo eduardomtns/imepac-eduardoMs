@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "279054833520",
-    "project_id": "app-android-studio-8a9d0",
-    "storage_bucket": "app-android-studio-8a9d0.appspot.com"
+    "project_number": "636709600761",
+    "project_id": "imepac-app-f2d1d",
+    "storage_bucket": "imepac-app-f2d1d.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:279054833520:android:a7645961dec791a2f621b5",
+        "mobilesdk_app_id": "1:636709600761:android:baea45c240f6e83bbd1128",
         "android_client_info": {
           "package_name": "br.com.faculdade.appandroidstudio"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyD8YUErQh1oBDeObADWcMv4MSZrv3hjyIk"
+          "current_key": "AIzaSyCqoHSriToHlDSDOSR0AFW-PCtYPpozkWU"
         }
       ],
       "services": {
