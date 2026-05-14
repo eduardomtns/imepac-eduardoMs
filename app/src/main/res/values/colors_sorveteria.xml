@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sorvet_bg">#FFF5F0EB</color>
+    <color name="sorvet_bg_dark">#FF1C1917</color>
+    <color name="sorvet_surface">#FFFFFFFF</color>
+    <color name="sorvet_primary">#FF0D9488</color>
+    <color name="sorvet_primary_soft">#FFCCFBF1</color>
+    <color name="sorvet_accent">#FFEA580C</color>
+    <color name="sorvet_text">#FF292524</color>
+    <color name="sorvet_text_muted">#FF78716C</color>
+    <color name="sorvet_chip_bg">#FFE7E5E4</color>
+    <color name="sorvet_success">#FF16A34A</color>
+    <color name="sorvet_warning">#FFEAB308</color>
+    <color name="sorvet_error">#FFDC2626</color>
+    <color name="sorvet_stroke">#1A0D9488</color>
+    <color name="sorvet_shadow">#14000000</color>
+    <color name="sorvet_nav_bg">#FFFDFCFB</color>
+</resources>

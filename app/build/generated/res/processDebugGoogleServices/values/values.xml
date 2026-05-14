@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="gcm_defaultSenderId" translatable="false">279054833520</string>
-    <string name="google_api_key" translatable="false">AIzaSyD8YUErQh1oBDeObADWcMv4MSZrv3hjyIk</string>
-    <string name="google_app_id" translatable="false">1:279054833520:android:a7645961dec791a2f621b5</string>
-    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD8YUErQh1oBDeObADWcMv4MSZrv3hjyIk</string>
-    <string name="google_storage_bucket" translatable="false">app-android-studio-8a9d0.appspot.com</string>
-    <string name="project_id" translatable="false">app-android-studio-8a9d0</string>
+    <string name="gcm_defaultSenderId" translatable="false">636709600761</string>
+    <string name="google_api_key" translatable="false">AIzaSyCqoHSriToHlDSDOSR0AFW-PCtYPpozkWU</string>
+    <string name="google_app_id" translatable="false">1:636709600761:android:baea45c240f6e83bbd1128</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCqoHSriToHlDSDOSR0AFW-PCtYPpozkWU</string>
+    <string name="google_storage_bucket" translatable="false">imepac-app-f2d1d.firebasestorage.app</string>
+    <string name="project_id" translatable="false">imepac-app-f2d1d</string>
 </resources>

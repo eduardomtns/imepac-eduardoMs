@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_sorveteria_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.vendas.VendasFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_vendas" />
+
+    <fragment
+        android:id="@+id/nav_carrinho"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.carrinho.CarrinhoFragment"
+        android:label="@string/nav_carrinho"
+        tools:layout="@layout/fragment_carrinho" />
+
+    <fragment
+        android:id="@+id/nav_produtos"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.produtos.ProdutosFragment"
+        android:label="@string/nav_produtos"
+        tools:layout="@layout/fragment_produtos" />
+
+    <fragment
+        android:id="@+id/nav_pedidos"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.pedidos.PedidosFragment"
+        android:label="@string/nav_pedidos"
+        tools:layout="@layout/fragment_pedidos" />
+
+    <fragment
+        android:id="@+id/nav_mais"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.mais.MaisFragment"
+        android:label="@string/nav_mais"
+        tools:layout="@layout/fragment_mais">
+        <action
+            android:id="@+id/action_mais_to_clientes"
+            app:destination="@id/dest_clientes" />
+        <action
+            android:id="@+id/action_mais_to_estoque"
+            app:destination="@id/dest_estoque" />
+        <action
+            android:id="@+id/action_mais_to_financeiro"
+            app:destination="@id/dest_financeiro" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dest_clientes"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.clientes.ClientesFragment"
+        android:label="@string/title_clientes"
+        tools:layout="@layout/fragment_clientes" />
+
+    <fragment
+        android:id="@+id/dest_estoque"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.estoque.EstoqueFragment"
+        android:label="@string/title_estoque"
+        tools:layout="@layout/fragment_estoque" />
+
+    <fragment
+        android:id="@+id/dest_financeiro"
+        android:name="br.com.faculdade.appandroidstudio.sorveteria.ui.financeiro.FinanceiroFragment"
+        android:label="@string/title_financeiro"
+        tools:layout="@layout/fragment_financeiro" />
+</navigation>
