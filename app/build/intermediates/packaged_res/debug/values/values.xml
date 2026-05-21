@@ -14,20 +14,25 @@
     <color name="gradient_top">#FF134E4A</color>
     <color name="hint_auth">#CCB8A99A</color>
     <color name="shadow_layer">#40000000</color>
-    <color name="sorvet_accent">#FFEA580C</color>
-    <color name="sorvet_bg">#FFF5F0EB</color>
+    <color name="sorvet_accent">#FFF59E0B</color>
+    <color name="sorvet_accent_soft">#FFFEF3C7</color>
+    <color name="sorvet_bg">#FFFFF7ED</color>
     <color name="sorvet_bg_dark">#FF1C1917</color>
-    <color name="sorvet_chip_bg">#FFE7E5E4</color>
+    <color name="sorvet_chip_bg_idle">#FFFDF2F8</color>
     <color name="sorvet_error">#FFDC2626</color>
-    <color name="sorvet_nav_bg">#FFFDFCFB</color>
-    <color name="sorvet_primary">#FF0D9488</color>
-    <color name="sorvet_primary_soft">#FFCCFBF1</color>
-    <color name="sorvet_shadow">#14000000</color>
-    <color name="sorvet_stroke">#1A0D9488</color>
+    <color name="sorvet_mint">#FF2DD4BF</color>
+    <color name="sorvet_nav_bg">#FFFFFBF7</color>
+    <color name="sorvet_primary">#FFDB2777</color>
+    <color name="sorvet_primary_dark">#FFBE185D</color>
+    <color name="sorvet_primary_soft">#FFFCE7F3</color>
+    <color name="sorvet_shadow">#1ADB2777</color>
+    <color name="sorvet_stroke">#33DB2777</color>
     <color name="sorvet_success">#FF16A34A</color>
     <color name="sorvet_surface">#FFFFFFFF</color>
-    <color name="sorvet_text">#FF292524</color>
+    <color name="sorvet_surface_warm">#FFFFF1F5</color>
+    <color name="sorvet_text">#FF44403C</color>
     <color name="sorvet_text_muted">#FF78716C</color>
+    <color name="sorvet_toolbar_bg">#E6FFFFFF</color>
     <color name="sorvet_warning">#FFEAB308</color>
     <color name="stroke_subtle">#66F8F5F0</color>
     <color name="surface_card">#CC292524</color>
@@ -42,11 +47,14 @@
     <dimen name="main_logo_box">88dp</dimen>
     <dimen name="profile_avatar_ring">168dp</dimen>
     <dimen name="profile_header_height">188dp</dimen>
+    <dimen name="toolbar_logo_size">32dp</dimen>
     <string name="action_cancelar">Cancelar</string>
     <string name="action_confirmar">Confirmar</string>
     <string name="action_salvar">Salvar</string>
     <string name="action_sign_out">Sair da conta</string>
-    <string name="app_name">Sorveteria Gestão</string>
+    <string name="app_name">FrostCream</string>
+    <string name="brand_name">FrostCream</string>
+    <string name="brand_tagline">Sorveteria &amp; gelateria</string>
     <string name="carrinho_subtitulo">Ajuste quantidades e finalize quando estiver pronto.</string>
     <string name="cliente_historico">Histórico de pedidos</string>
     <string name="clientes_novo">Novo cliente</string>
@@ -75,7 +83,7 @@
     <string name="home_faturamento_hoje">Faturamento hoje</string>
     <string name="home_pedidos_hoje">Pedidos hoje</string>
     <string name="home_pedidos_recentes">Pedidos recentes</string>
-    <string name="home_tagline">Painel da sorveteria — vendas, estoque e clientes.</string>
+    <string name="home_tagline">Painel FrostCream — vendas, estoque e clientes.</string>
     <string name="home_top_vendidos">Mais vendidos</string>
     <string name="label_categoria">Categoria</string>
     <string name="label_descricao">Descrição</string>
@@ -102,11 +110,16 @@
     <string name="pdv_busca_hint">Buscar produto…</string>
     <string name="pdv_carrinho">Carrinho</string>
     <string name="pdv_categoria_todas">Todas</string>
+    <string name="pdv_categorias_label">Sabores e categorias</string>
     <string name="pdv_cliente_balcao">Balcão</string>
     <string name="pdv_cliente_opcional">Cliente (opcional)</string>
     <string name="pdv_finalizar">Finalizar venda</string>
     <string name="pdv_limpar">Limpar</string>
     <string name="pdv_pagamento">Forma de pagamento</string>
+    <string name="pdv_pagina_anterior">Anterior</string>
+    <string name="pdv_pagina_info">Página %1$d de %2$d</string>
+    <string name="pdv_pagina_proxima">Próxima</string>
+    <string name="pdv_titulo_catalogo">Cardápio do dia</string>
     <string name="pdv_total">Total</string>
     <string name="pedido_marcar_cancelar_pedido">Cancelar</string>
     <string name="pedido_marcar_concluido">Concluir</string>
@@ -129,7 +142,7 @@
     <string name="title_estoque">Estoque</string>
     <string name="title_financeiro">Financeiro</string>
     <string name="toast_item_carrinho">Item adicionado ao carrinho</string>
-    <string name="vendas_subtitulo">Toque em adicionar para enviar o item ao carrinho.</string>
+    <string name="vendas_subtitulo">Escolha os sabores e adicione ao carrinho.</string>
     <style name="AuthFormPanel">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">312dp</item>
@@ -186,12 +199,63 @@
         <item name="android:statusBarColor">@color/gradient_top</item>
         <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
     </style>
+    <style name="Theme.FrostCream.Main" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sorvet_primary</item>
+        <item name="colorOnPrimary">@color/sorvet_surface</item>
+        <item name="colorSecondary">@color/sorvet_accent</item>
+        <item name="colorSurface">@color/sorvet_surface</item>
+        <item name="android:windowBackground">@drawable/sorvet_bg_gradient</item>
+        <item name="android:statusBarColor">@color/sorvet_bg</item>
+        <item name="android:navigationBarColor">@color/sorvet_nav_bg</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+        <item name="materialButtonStyle">@style/Widget.Sorveteria.Button</item>
+    </style>
+    <style name="Widget.Sorveteria.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/sorvet_primary</item>
+        <item name="android:textColor">@color/sorvet_surface</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Widget.Sorveteria.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/sorvet_primary</item>
+        <item name="android:textColor">@color/sorvet_primary</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Widget.Sorveteria.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/sorvet_primary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
     <style name="Widget.Sorveteria.Card" parent="Widget.Material3.CardView.Elevated">
         <item name="cardCornerRadius">18dp</item>
-        <item name="cardElevation">6dp</item>
+        <item name="cardElevation">4dp</item>
         <item name="strokeWidth">1dp</item>
         <item name="strokeColor">@color/sorvet_stroke</item>
         <item name="cardBackgroundColor">@color/sorvet_surface</item>
+    </style>
+    <style name="Widget.Sorveteria.Card.Soft" parent="Widget.Sorveteria.Card">
+        <item name="cardBackgroundColor">@color/sorvet_surface_warm</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="Widget.Sorveteria.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/sorvet_chip_bg</item>
+        <item name="android:textColor">@color/sorvet_chip_text</item>
+        <item name="chipStrokeColor">@color/sorvet_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="Widget.Sorveteria.SearchInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/sorvet_surface</item>
+        <item name="boxStrokeColor">@color/sorvet_primary</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/sorvet_text_muted</item>
+        <item name="startIconDrawable">@drawable/ic_search_sorvet</item>
+        <item name="startIconTint">@color/sorvet_primary</item>
     </style>
     <style name="containerComponents" parent="AuthFormPanel"/>
 </resources>

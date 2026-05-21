@@ -12,4 +12,17 @@
         <item name="android:statusBarColor">@color/gradient_top</item>
         <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
     </style>
+
+    <!-- Painel FrostCream após login -->
+    <style name="Theme.FrostCream.Main" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sorvet_primary</item>
+        <item name="colorOnPrimary">@color/sorvet_surface</item>
+        <item name="colorSecondary">@color/sorvet_accent</item>
+        <item name="colorSurface">@color/sorvet_surface</item>
+        <item name="android:windowBackground">@drawable/sorvet_bg_gradient</item>
+        <item name="android:statusBarColor">@color/sorvet_bg</item>
+        <item name="android:navigationBarColor">@color/sorvet_nav_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="materialButtonStyle">@style/Widget.Sorveteria.Button</item>
+    </style>
 </resources>

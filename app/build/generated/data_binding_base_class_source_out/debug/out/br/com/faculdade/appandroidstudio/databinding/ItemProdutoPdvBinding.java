@@ -4,6 +4,7 @@ package br.com.faculdade.appandroidstudio.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -24,6 +25,9 @@ public final class ItemProdutoPdvBinding implements ViewBinding {
   public final MaterialButton btnAdd;
 
   @NonNull
+  public final FrameLayout iconContainer;
+
+  @NonNull
   public final TextView textMeta;
 
   @NonNull
@@ -33,9 +37,11 @@ public final class ItemProdutoPdvBinding implements ViewBinding {
   public final TextView textPreco;
 
   private ItemProdutoPdvBinding(@NonNull MaterialCardView rootView, @NonNull MaterialButton btnAdd,
-      @NonNull TextView textMeta, @NonNull TextView textNome, @NonNull TextView textPreco) {
+      @NonNull FrameLayout iconContainer, @NonNull TextView textMeta, @NonNull TextView textNome,
+      @NonNull TextView textPreco) {
     this.rootView = rootView;
     this.btnAdd = btnAdd;
+    this.iconContainer = iconContainer;
     this.textMeta = textMeta;
     this.textNome = textNome;
     this.textPreco = textPreco;
@@ -74,6 +80,12 @@ public final class ItemProdutoPdvBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.icon_container;
+      FrameLayout iconContainer = ViewBindings.findChildViewById(rootView, id);
+      if (iconContainer == null) {
+        break missingId;
+      }
+
       id = R.id.text_meta;
       TextView textMeta = ViewBindings.findChildViewById(rootView, id);
       if (textMeta == null) {
@@ -92,8 +104,8 @@ public final class ItemProdutoPdvBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemProdutoPdvBinding((MaterialCardView) rootView, btnAdd, textMeta, textNome,
-          textPreco);
+      return new ItemProdutoPdvBinding((MaterialCardView) rootView, btnAdd, iconContainer, textMeta,
+          textNome, textPreco);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

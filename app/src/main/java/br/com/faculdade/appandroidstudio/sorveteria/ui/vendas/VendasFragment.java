@@ -10,6 +10,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.view.ContextThemeWrapper;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -29,13 +30,16 @@ import br.com.faculdade.appandroidstudio.sorveteria.model.Produto;
 import br.com.faculdade.appandroidstudio.sorveteria.ui.util.UiUtils;
 
 /**
- * Catálogo para venda (busca, categorias, adicionar ao carrinho compartilhado).
+ * Catálogo para venda (busca, categorias, paginação, adicionar ao carrinho compartilhado).
  */
 public class VendasFragment extends Fragment {
+
+    private static final int ITENS_POR_PAGINA = 6;
 
     private FragmentVendasBinding binding;
     private SorveteriaRepository repo;
     private String categoriaFiltro = null;
+    private int paginaAtual = 1;
     private final ProdutoAdapter produtoAdapter = new ProdutoAdapter(this::onAdicionar);
 
     @Nullable
@@ -67,6 +71,21 @@ public class VendasFragment extends Fragment {
 
             @Override
             public void afterTextChanged(Editable s) {
+                paginaAtual = 1;
+                atualizarListaProdutos();
+            }
+        });
+
+        binding.btnPaginaAnterior.setOnClickListener(v -> {
+            if (paginaAtual > 1) {
+                paginaAtual--;
+                atualizarListaProdutos();
+            }
+        });
+
+        binding.btnPaginaProxima.setOnClickListener(v -> {
+            if (binding.btnPaginaProxima.isEnabled()) {
+                paginaAtual++;
                 atualizarListaProdutos();
             }
         });
@@ -79,20 +98,11 @@ public class VendasFragment extends Fragment {
         group.removeAllViews();
         group.setSingleSelection(true);
 
-        Chip todas = new Chip(requireContext());
-        todas.setText(R.string.pdv_categoria_todas);
-        todas.setTag("ALL");
-        todas.setCheckable(true);
-        todas.setId(View.generateViewId());
+        Chip todas = criarChipCategoria(getString(R.string.pdv_categoria_todas), "ALL");
         group.addView(todas);
 
         for (String cat : Categoria.todas()) {
-            Chip chip = new Chip(requireContext());
-            chip.setText(cat);
-            chip.setTag(cat);
-            chip.setCheckable(true);
-            chip.setId(View.generateViewId());
-            group.addView(chip);
+            group.addView(criarChipCategoria(cat, cat));
         }
 
         group.setOnCheckedChangeListener((g, checkedId) -> {
@@ -105,10 +115,21 @@ public class VendasFragment extends Fragment {
             }
             String tag = String.valueOf(selected.getTag());
             categoriaFiltro = "ALL".equals(tag) ? null : tag;
+            paginaAtual = 1;
             atualizarListaProdutos();
         });
 
         group.check(todas.getId());
+    }
+
+    private Chip criarChipCategoria(CharSequence label, String tag) {
+        ContextThemeWrapper themed = new ContextThemeWrapper(requireContext(), R.style.Widget_Sorveteria_Chip);
+        Chip chip = new Chip(themed, null, R.style.Widget_Sorveteria_Chip);
+        chip.setText(label);
+        chip.setTag(tag);
+        chip.setCheckable(true);
+        chip.setId(View.generateViewId());
+        return chip;
     }
 
     private void onAdicionar(String produtoId) {
@@ -118,7 +139,21 @@ public class VendasFragment extends Fragment {
 
     private void atualizarListaProdutos() {
         String q = binding.inputBusca.getText() == null ? "" : binding.inputBusca.getText().toString();
-        produtoAdapter.submit(repo.buscarProdutos(q, categoriaFiltro));
+        SorveteriaRepository.PaginaProdutos pagina = repo.buscarProdutosPaginados(
+                q, categoriaFiltro, paginaAtual, ITENS_POR_PAGINA);
+        paginaAtual = pagina.paginaAtual;
+        produtoAdapter.submit(pagina.itens);
+        atualizarControlesPaginacao(pagina);
+    }
+
+    private void atualizarControlesPaginacao(SorveteriaRepository.PaginaProdutos pagina) {
+        binding.textPaginaInfo.setText(
+                getString(R.string.pdv_pagina_info, pagina.paginaAtual, pagina.totalPaginas));
+        binding.btnPaginaAnterior.setEnabled(pagina.paginaAtual > 1);
+        binding.btnPaginaProxima.setEnabled(pagina.paginaAtual < pagina.totalPaginas);
+        boolean mostrarBarra = pagina.totalItens > ITENS_POR_PAGINA
+                || pagina.totalPaginas > 1;
+        binding.barPaginacao.setVisibility(mostrarBarra ? View.VISIBLE : View.GONE);
     }
 
     @Override

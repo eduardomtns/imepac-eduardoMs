@@ -7,7 +7,6 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.gms.tasks.OnCompleteListener;
@@ -73,15 +72,12 @@ public class FormCadastro extends AppCompatActivity {
     private void registerAccount(View anchor, String mail, String secret, String displayName) {
         FirebaseAuth.getInstance()
                 .createUserWithEmailAndPassword(mail, secret)
-                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
-                    @Override
-                    public void onComplete(@NonNull Task<AuthResult> task) {
-                        if (task.isSuccessful()) {
-                            pushDisplayNameToCloud(displayName);
-                            flashShort(anchor, SNACK_OK);
-                        } else {
-                            flashShort(anchor, describeAuthFailure(task.getException()));
-                        }
+                .addOnCompleteListener(this, task -> {
+                    if (task.isSuccessful()) {
+                        pushDisplayNameToCloud(displayName);
+                        flashShort(anchor, SNACK_OK);
+                    } else {
+                        flashShort(anchor, describeAuthFailure(task.getException()));
                     }
                 });
     }
@@ -99,18 +95,8 @@ public class FormCadastro extends AppCompatActivity {
                 .document(signed.getUid());
 
         doc.set(row)
-                .addOnSuccessListener(new OnSuccessListener<Void>() {
-                    @Override
-                    public void onSuccess(Void unused) {
-                        Log.d(TAG_FIRESTORE_OK, "Documento gravado");
-                    }
-                })
-                .addOnFailureListener(new OnFailureListener() {
-                    @Override
-                    public void onFailure(@NonNull Exception e) {
-                        Log.e(TAG_FIRESTORE_ERR, "Falha ao gravar", e);
-                    }
-                });
+                .addOnSuccessListener(unused -> Log.d(TAG_FIRESTORE_OK, "Documento gravado"))
+                .addOnFailureListener(e -> Log.e(TAG_FIRESTORE_ERR, "Falha ao gravar", e));
     }
 
     private static String describeAuthFailure(Exception raw) {

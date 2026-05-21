@@ -12,6 +12,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import br.com.faculdade.appandroidstudio.R;
+import com.google.android.material.button.MaterialButton;
 import com.google.android.material.chip.ChipGroup;
 import com.google.android.material.textfield.TextInputEditText;
 import java.lang.NullPointerException;
@@ -23,6 +24,15 @@ public final class FragmentVendasBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final LinearLayout barPaginacao;
+
+  @NonNull
+  public final MaterialButton btnPaginaAnterior;
+
+  @NonNull
+  public final MaterialButton btnPaginaProxima;
+
+  @NonNull
   public final ChipGroup chipCategorias;
 
   @NonNull
@@ -32,15 +42,24 @@ public final class FragmentVendasBinding implements ViewBinding {
   public final RecyclerView recyclerProdutos;
 
   @NonNull
+  public final TextView textPaginaInfo;
+
+  @NonNull
   public final TextView textSubtitulo;
 
-  private FragmentVendasBinding(@NonNull LinearLayout rootView, @NonNull ChipGroup chipCategorias,
-      @NonNull TextInputEditText inputBusca, @NonNull RecyclerView recyclerProdutos,
+  private FragmentVendasBinding(@NonNull LinearLayout rootView, @NonNull LinearLayout barPaginacao,
+      @NonNull MaterialButton btnPaginaAnterior, @NonNull MaterialButton btnPaginaProxima,
+      @NonNull ChipGroup chipCategorias, @NonNull TextInputEditText inputBusca,
+      @NonNull RecyclerView recyclerProdutos, @NonNull TextView textPaginaInfo,
       @NonNull TextView textSubtitulo) {
     this.rootView = rootView;
+    this.barPaginacao = barPaginacao;
+    this.btnPaginaAnterior = btnPaginaAnterior;
+    this.btnPaginaProxima = btnPaginaProxima;
     this.chipCategorias = chipCategorias;
     this.inputBusca = inputBusca;
     this.recyclerProdutos = recyclerProdutos;
+    this.textPaginaInfo = textPaginaInfo;
     this.textSubtitulo = textSubtitulo;
   }
 
@@ -71,6 +90,24 @@ public final class FragmentVendasBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.bar_paginacao;
+      LinearLayout barPaginacao = ViewBindings.findChildViewById(rootView, id);
+      if (barPaginacao == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_pagina_anterior;
+      MaterialButton btnPaginaAnterior = ViewBindings.findChildViewById(rootView, id);
+      if (btnPaginaAnterior == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_pagina_proxima;
+      MaterialButton btnPaginaProxima = ViewBindings.findChildViewById(rootView, id);
+      if (btnPaginaProxima == null) {
+        break missingId;
+      }
+
       id = R.id.chip_categorias;
       ChipGroup chipCategorias = ViewBindings.findChildViewById(rootView, id);
       if (chipCategorias == null) {
@@ -89,14 +126,21 @@ public final class FragmentVendasBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.text_pagina_info;
+      TextView textPaginaInfo = ViewBindings.findChildViewById(rootView, id);
+      if (textPaginaInfo == null) {
+        break missingId;
+      }
+
       id = R.id.text_subtitulo;
       TextView textSubtitulo = ViewBindings.findChildViewById(rootView, id);
       if (textSubtitulo == null) {
         break missingId;
       }
 
-      return new FragmentVendasBinding((LinearLayout) rootView, chipCategorias, inputBusca,
-          recyclerProdutos, textSubtitulo);
+      return new FragmentVendasBinding((LinearLayout) rootView, barPaginacao, btnPaginaAnterior,
+          btnPaginaProxima, chipCategorias, inputBusca, recyclerProdutos, textPaginaInfo,
+          textSubtitulo);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

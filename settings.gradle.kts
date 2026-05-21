@@ -14,5 +14,5 @@ dependencyResolutionManagement {
 
 }
 
-rootProject.name = "App Android Studio"
+rootProject.name = "FrostCream"
 include(":app")

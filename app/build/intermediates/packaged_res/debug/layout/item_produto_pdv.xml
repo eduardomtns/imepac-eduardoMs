@@ -5,78 +5,89 @@
     style="@style/Widget.Sorveteria.Card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="12dp">
+    android:layout_marginBottom="10dp">
 
-    <LinearLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:padding="14dp">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+        <FrameLayout
+            android:id="@+id/icon_container"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/sorvet_icon_circle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
 
             <ImageView
-                android:layout_width="40dp"
-                android:layout_height="40dp"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
                 android:contentDescription="@null"
                 android:src="@drawable/ic_nav_icecream"
-                app:tint="@color/sorvet_accent" />
+                app:tint="@color/sorvet_primary" />
+        </FrameLayout>
 
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="12dp"
-                android:layout_weight="1"
-                android:orientation="vertical">
+        <TextView
+            android:id="@+id/text_nome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="@color/sorvet_text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/text_preco"
+            app:layout_constraintStart_toEndOf="@id/icon_container"
+            app:layout_constraintTop_toTopOf="@id/icon_container"
+            tools:text="Casquinha 2 bolas" />
 
-                <TextView
-                    android:id="@+id/text_nome"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:breakStrategy="simple"
-                    android:hyphenationFrequency="none"
-                    android:lineSpacingMultiplier="1.05"
-                    android:textColor="@color/sorvet_text"
-                    android:textSize="15sp"
-                    android:textStyle="bold"
-                    tools:text="Casquinha 2 bolas" />
-
-                <TextView
-                    android:id="@+id/text_meta"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:breakStrategy="simple"
-                    android:hyphenationFrequency="none"
-                    android:textColor="@color/sorvet_text_muted"
-                    android:textSize="13sp"
-                    tools:text="Sorvete · Estoque 40" />
-            </LinearLayout>
-        </LinearLayout>
+        <TextView
+            android:id="@+id/text_meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="@color/sorvet_text_muted"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/text_preco"
+            app:layout_constraintStart_toEndOf="@id/icon_container"
+            app:layout_constraintTop_toBottomOf="@id/text_nome"
+            tools:text="Sorvete · Estoque 40" />
 
         <TextView
             android:id="@+id/text_preco"
-            android:layout_width="match_parent"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:textColor="@color/sorvet_primary"
-            android:textSize="17sp"
+            android:background="@drawable/sorvet_accent_price_bg"
+            android:fontFamily="sans-serif-medium"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/sorvet_primary_dark"
+            android:textSize="15sp"
             android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
             tools:text="R$ 12,00" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_add"
-            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-            android:layout_width="match_parent"
+            style="@style/Widget.Sorveteria.Button"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:minHeight="48dp"
+            android:minHeight="44dp"
             android:text="@string/pdv_adicionar"
-            app:cornerRadius="12dp"
-            app:strokeColor="@color/sorvet_primary" />
-    </LinearLayout>
+            app:icon="@drawable/ic_nav_cart"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconTint="@color/sorvet_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/icon_container" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
 </com.google.android.material.card.MaterialCardView>

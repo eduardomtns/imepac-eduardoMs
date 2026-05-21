@@ -2164,19 +2164,27 @@ color secondary_text_disabled_material_dark
 color secondary_text_disabled_material_light
 color shadow_layer
 color sorvet_accent
+color sorvet_accent_soft
 color sorvet_bg
 color sorvet_bg_dark
+color sorvet_bottom_nav
 color sorvet_chip_bg
+color sorvet_chip_bg_idle
+color sorvet_chip_text
 color sorvet_error
+color sorvet_mint
 color sorvet_nav_bg
 color sorvet_primary
+color sorvet_primary_dark
 color sorvet_primary_soft
 color sorvet_shadow
 color sorvet_stroke
 color sorvet_success
 color sorvet_surface
+color sorvet_surface_warm
 color sorvet_text
 color sorvet_text_muted
+color sorvet_toolbar_bg
 color sorvet_warning
 color stroke_subtle
 color surface_card
@@ -2990,6 +2998,7 @@ dimen notification_top_pad_large_text
 dimen profile_avatar_ring
 dimen profile_header_height
 dimen sliding_pane_detail_pane_width
+dimen toolbar_logo_size
 dimen tooltip_corner_radius
 dimen tooltip_horizontal_padding
 dimen tooltip_margin
@@ -3141,6 +3150,7 @@ drawable ic_nav_icecream
 drawable ic_nav_menu
 drawable ic_nav_receipt
 drawable ic_search_black_24
+drawable ic_search_sorvet
 drawable ic_user4
 drawable logo
 drawable m3_avd_hide_password
@@ -3214,10 +3224,15 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable sorvet_accent_price_bg
 drawable sorvet_bg_gradient
+drawable sorvet_btn_add
 drawable sorvet_card_bg
 drawable sorvet_card_elevated
 drawable sorvet_chip_status_bg
+drawable sorvet_icon_circle
+drawable sorvet_pagination_bar
+drawable sorvet_toolbar_bg
 drawable test_level_drawable
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
@@ -3316,6 +3331,7 @@ id auto
 id autoComplete
 id autoCompleteToEnd
 id autoCompleteToStart
+id bar_paginacao
 id barrier
 id baseline
 id beginOnFirstDraw
@@ -3347,6 +3363,8 @@ id btn_finalizar
 id btn_limpar
 id btn_mais
 id btn_menos
+id btn_pagina_anterior
+id btn_pagina_proxima
 id btn_saida
 id buttonPanel
 id cache_measures
@@ -3482,6 +3500,7 @@ id honorRequest
 id horizontal_only
 id icon
 id iconUser
+id icon_container
 id icon_group
 id icon_only
 id iconeEmail
@@ -3769,6 +3788,7 @@ id text_input_start_icon
 id text_lucro
 id text_meta
 id text_nome
+id text_pagina_info
 id text_pedidos
 id text_preco
 id text_qtd
@@ -3798,6 +3818,8 @@ id title_login
 id title_template
 id toggle
 id toolbar
+id toolbar_brand_name
+id toolbar_logo
 id top
 id topPanel
 id touch_outside
@@ -4054,6 +4076,7 @@ layout select_dialog_item_material
 layout select_dialog_multichoice_material
 layout select_dialog_singlechoice_material
 layout support_simple_spinner_dropdown_item
+layout toolbar_brand
 menu bottom_nav_sorveteria
 menu menu_main
 mipmap ic_launcher
@@ -4101,6 +4124,8 @@ string bottomsheet_action_expand
 string bottomsheet_action_expand_halfway
 string bottomsheet_drag_handle_clicked
 string bottomsheet_drag_handle_content_description
+string brand_name
+string brand_tagline
 string carrinho_subtitulo
 string character_counter_content_description
 string character_counter_overflowed_content_description
@@ -4298,11 +4323,16 @@ string pdv_adicionar
 string pdv_busca_hint
 string pdv_carrinho
 string pdv_categoria_todas
+string pdv_categorias_label
 string pdv_cliente_balcao
 string pdv_cliente_opcional
 string pdv_finalizar
 string pdv_limpar
 string pdv_pagamento
+string pdv_pagina_anterior
+string pdv_pagina_info
+string pdv_pagina_proxima
+string pdv_titulo_catalogo
 string pdv_total
 string pedido_marcar_cancelar_pedido
 string pedido_marcar_concluido
@@ -4893,6 +4923,7 @@ style Theme_Design_Light
 style Theme_Design_Light_BottomSheetDialog
 style Theme_Design_Light_NoActionBar
 style Theme_Design_NoActionBar
+style Theme_FrostCream_Main
 style Theme_Material3_Dark
 style Theme_Material3_Dark_BottomSheetDialog
 style Theme_Material3_Dark_Dialog
@@ -5457,7 +5488,13 @@ style Widget_MaterialComponents_Toolbar_Primary
 style Widget_MaterialComponents_Toolbar_PrimarySurface
 style Widget_MaterialComponents_Toolbar_Surface
 style Widget_MaterialComponents_Tooltip
+style Widget_Sorveteria_Button
+style Widget_Sorveteria_Button_Outlined
+style Widget_Sorveteria_Button_Text
 style Widget_Sorveteria_Card
+style Widget_Sorveteria_Card_Soft
+style Widget_Sorveteria_Chip
+style Widget_Sorveteria_SearchInput
 style Widget_Support_CoordinatorLayout
 style containerComponents
 styleable ActionBar background backgroundSplit backgroundStacked contentInsetEnd contentInsetEndWithActions contentInsetLeft contentInsetRight contentInsetStart contentInsetStartWithNavigation customNavigationLayout displayOptions divider elevation height hideOnContentScroll homeAsUpIndicator homeLayout icon indeterminateProgressStyle itemPadding logo navigationMode popupTheme progressBarPadding progressBarStyle subtitle subtitleTextStyle title titleTextStyle

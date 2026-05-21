@@ -35,6 +35,21 @@ public final class SorveteriaRepository {
         }
     }
 
+    /** Resultado de uma página do catálogo (busca + filtro de categoria). */
+    public static final class PaginaProdutos {
+        public final List<Produto> itens;
+        public final int paginaAtual;
+        public final int totalPaginas;
+        public final int totalItens;
+
+        public PaginaProdutos(List<Produto> itens, int paginaAtual, int totalPaginas, int totalItens) {
+            this.itens = itens;
+            this.paginaAtual = paginaAtual;
+            this.totalPaginas = totalPaginas;
+            this.totalItens = totalItens;
+        }
+    }
+
     private static final int ESTOQUE_BAIXO_LIMITE = 8;
     private static SorveteriaRepository instance;
 
@@ -86,6 +101,31 @@ public final class SorveteriaRepository {
         produtos.add(new Produto(p6, "Açaí 500ml premium", 28.0, Categoria.ACAI, 4, ""));
         produtos.add(new Produto(p7, "Água 500ml", 4.0, Categoria.BEBIDA, 60, ""));
         produtos.add(new Produto(p8, "Refrigerante lata", 6.5, Categoria.BEBIDA, 35, ""));
+
+        produtos.add(new Produto(id(), "Casquinha 3 bolas", 15.0, Categoria.SORVETE, 28, ""));
+        produtos.add(new Produto(id(), "Picolé Frutas vermelhas", 7.0, Categoria.SORVETE, 50, ""));
+        produtos.add(new Produto(id(), "Picolé Brigadeiro", 8.0, Categoria.SORVETE, 45, ""));
+        produtos.add(new Produto(id(), "Banana Split", 24.0, Categoria.SORVETE, 12, ""));
+        produtos.add(new Produto(id(), "Taça Prestígio", 21.0, Categoria.SORVETE, 18, ""));
+        produtos.add(new Produto(id(), "Sorvete pote 500ml", 26.0, Categoria.SORVETE, 20, ""));
+        produtos.add(new Produto(id(), "Waffle com 2 bolas", 22.0, Categoria.SORVETE, 14, ""));
+        produtos.add(new Produto(id(), "Brownie com bola", 19.0, Categoria.SORVETE, 16, ""));
+        produtos.add(new Produto(id(), "Frozen Yogurt Morango", 17.0, Categoria.SORVETE, 25, ""));
+
+        produtos.add(new Produto(id(), "Milkshake Baunilha 400ml", 15.0, Categoria.MILKSHAKE, 24, ""));
+        produtos.add(new Produto(id(), "Milkshake Nutella 500ml", 24.0, Categoria.MILKSHAKE, 10, ""));
+        produtos.add(new Produto(id(), "Milkshake Cookies 500ml", 23.0, Categoria.MILKSHAKE, 11, ""));
+        produtos.add(new Produto(id(), "Milkshake Menta 400ml", 16.5, Categoria.MILKSHAKE, 18, ""));
+
+        produtos.add(new Produto(id(), "Açaí 700ml família", 35.0, Categoria.ACAI, 8, ""));
+        produtos.add(new Produto(id(), "Bowl Açaí fitness", 23.0, Categoria.ACAI, 12, ""));
+        produtos.add(new Produto(id(), "Açaí com Nutella 400ml", 25.0, Categoria.ACAI, 9, ""));
+
+        produtos.add(new Produto(id(), "Suco natural laranja", 9.0, Categoria.BEBIDA, 30, ""));
+        produtos.add(new Produto(id(), "Chá gelado limão", 8.0, Categoria.BEBIDA, 28, ""));
+        produtos.add(new Produto(id(), "Café gelado", 10.0, Categoria.BEBIDA, 22, ""));
+        produtos.add(new Produto(id(), "Água de coco 300ml", 7.0, Categoria.BEBIDA, 40, ""));
+        produtos.add(new Produto(id(), "Smoothie tropical", 14.0, Categoria.BEBIDA, 20, ""));
 
         Cliente c1 = new Cliente(id(), "Marina Souza", "(34) 99100-2233");
         Cliente c2 = new Cliente(id(), "Pedro Lima", "(34) 98877-4411");
@@ -185,6 +225,21 @@ public final class SorveteriaRepository {
             out.add(p);
         }
         return out;
+    }
+
+    public PaginaProdutos buscarProdutosPaginados(String filtroTexto, String categoriaOuNull,
+                                                    int pagina, int tamanhoPagina) {
+        List<Produto> todos = buscarProdutos(filtroTexto, categoriaOuNull);
+        int totalItens = todos.size();
+        int porPagina = Math.max(1, tamanhoPagina);
+        int totalPaginas = totalItens == 0 ? 1 : (int) Math.ceil((double) totalItens / porPagina);
+        int paginaSegura = Math.max(1, Math.min(pagina, totalPaginas));
+        int inicio = (paginaSegura - 1) * porPagina;
+        int fim = Math.min(inicio + porPagina, totalItens);
+        List<Produto> fatia = totalItens == 0
+                ? new ArrayList<>()
+                : new ArrayList<>(todos.subList(inicio, fim));
+        return new PaginaProdutos(fatia, paginaSegura, totalPaginas, totalItens);
     }
 
     public void salvarProduto(Produto p) {

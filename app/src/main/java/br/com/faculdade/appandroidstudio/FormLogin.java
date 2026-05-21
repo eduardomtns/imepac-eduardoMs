@@ -9,7 +9,6 @@ import android.widget.EditText;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.gms.tasks.OnCompleteListener;
@@ -71,19 +70,16 @@ public class FormLogin extends AppCompatActivity {
         loadingIndicator.setVisibility(View.VISIBLE);
 
         auth.signInWithEmailAndPassword(mail, secret)
-                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
-                    @Override
-                    public void onComplete(@NonNull Task<AuthResult> task) {
-                        loadingIndicator.setVisibility(View.INVISIBLE);
-                        submitButton.setEnabled(true);
+                .addOnCompleteListener(this, task -> {
+                    loadingIndicator.setVisibility(View.INVISIBLE);
+                    submitButton.setEnabled(true);
 
-                        if (task.isSuccessful()) {
-                            openProfileActivity();
-                            return;
-                        }
-
-                        flashMessage(anchor, describeLoginFailure(task.getException()));
+                    if (task.isSuccessful()) {
+                        openProfileActivity();
+                        return;
                     }
+
+                    flashMessage(anchor, describeLoginFailure(task.getException()));
                 });
     }
 

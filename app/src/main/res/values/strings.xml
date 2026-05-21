@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">Sorveteria Gestão</string>
+    <string name="app_name">FrostCream</string>
+    <string name="brand_name">FrostCream</string>
+    <string name="brand_tagline">Sorveteria &amp; gelateria</string>
     <string name="entrar">Entrar na conta</string>
     <string name="text_cadastro">Ainda não tem cadastro?</string>
     <string name="title_cadastro">Nova conta</string>
@@ -10,7 +12,7 @@
     <string name="register_cta">Registrar</string>
     <string name="profile_continue">Ir para o início</string>
     <string name="profile_sign_out">Encerrar sessão</string>
-    <string name="home_tagline">Painel da sorveteria — vendas, estoque e clientes.</string>
+    <string name="home_tagline">Painel FrostCream — vendas, estoque e clientes.</string>
     <string name="nav_home">Início</string>
     <string name="nav_carrinho">Carrinho</string>
     <string name="nav_produtos">Produtos</string>
@@ -29,11 +31,16 @@
     <string name="home_atalho_produtos">Produtos</string>
     <string name="home_atalho_pedidos">Pedidos</string>
     <string name="pdv_adicionar">+ Adicionar</string>
-    <string name="vendas_subtitulo">Toque em adicionar para enviar o item ao carrinho.</string>
+    <string name="pdv_titulo_catalogo">Cardápio do dia</string>
+    <string name="pdv_categorias_label">Sabores e categorias</string>
+    <string name="vendas_subtitulo">Escolha os sabores e adicione ao carrinho.</string>
     <string name="carrinho_subtitulo">Ajuste quantidades e finalize quando estiver pronto.</string>
     <string name="toast_item_carrinho">Item adicionado ao carrinho</string>
     <string name="pdv_busca_hint">Buscar produto…</string>
     <string name="pdv_categoria_todas">Todas</string>
+    <string name="pdv_pagina_anterior">Anterior</string>
+    <string name="pdv_pagina_proxima">Próxima</string>
+    <string name="pdv_pagina_info">Página %1$d de %2$d</string>
     <string name="pdv_carrinho">Carrinho</string>
     <string name="pdv_total">Total</string>
     <string name="pdv_finalizar">Finalizar venda</string>

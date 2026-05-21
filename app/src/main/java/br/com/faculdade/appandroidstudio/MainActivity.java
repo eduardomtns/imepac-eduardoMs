@@ -2,25 +2,29 @@ package br.com.faculdade.appandroidstudio;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.Gravity;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
+import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.Toolbar;
 import androidx.navigation.NavController;
 import androidx.navigation.fragment.NavHostFragment;
 import androidx.navigation.ui.AppBarConfiguration;
 import androidx.navigation.ui.NavigationUI;
 
-import com.google.android.material.snackbar.Snackbar;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 
 import br.com.faculdade.appandroidstudio.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
+
+    private static final String TAG_TOOLBAR_BRAND = "frostcream_toolbar_brand";
 
     private ActivityMainBinding binding;
     private AppBarConfiguration appBarConfiguration;
@@ -41,8 +45,9 @@ public class MainActivity extends AppCompatActivity {
 
         setSupportActionBar(binding.toolbar);
         if (getSupportActionBar() != null) {
-            getSupportActionBar().setDisplayShowTitleEnabled(true);
+            getSupportActionBar().setDisplayShowTitleEnabled(false);
         }
+        configurarMarcaToolbar();
 
         NavHostFragment navHost = (NavHostFragment) getSupportFragmentManager()
                 .findFragmentById(R.id.nav_host_fragment);
@@ -70,7 +75,21 @@ public class MainActivity extends AppCompatActivity {
                     || id == R.id.nav_pedidos
                     || id == R.id.nav_mais;
             binding.bottomNav.setVisibility(top ? View.VISIBLE : View.GONE);
+            binding.toolbar.setTitle("");
         });
+    }
+
+    private void configurarMarcaToolbar() {
+        if (binding.toolbar.findViewWithTag(TAG_TOOLBAR_BRAND) != null) {
+            return;
+        }
+        View brand = getLayoutInflater().inflate(R.layout.toolbar_brand, binding.toolbar, false);
+        brand.setTag(TAG_TOOLBAR_BRAND);
+        Toolbar.LayoutParams params = new Toolbar.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                Gravity.CENTER_HORIZONTAL);
+        binding.toolbar.addView(brand, params);
     }
 
     @Override
@@ -102,7 +121,4 @@ public class MainActivity extends AppCompatActivity {
         return super.onSupportNavigateUp();
     }
 
-    public void showSnack(@NonNull String message) {
-        Snackbar.make(binding.getRoot(), message, Snackbar.LENGTH_SHORT).show();
-    }
 }

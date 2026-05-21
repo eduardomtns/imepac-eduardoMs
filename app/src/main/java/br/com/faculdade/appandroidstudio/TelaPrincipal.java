@@ -5,7 +5,6 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.TextView;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.gms.tasks.OnCompleteListener;
@@ -67,12 +66,9 @@ public class TelaPrincipal extends AppCompatActivity {
                 .collection("Usuarios")
                 .document(session.getUid())
                 .get()
-                .addOnCompleteListener(new OnCompleteListener<DocumentSnapshot>() {
-                    @Override
-                    public void onComplete(@NonNull Task<DocumentSnapshot> task) {
-                        String resolved = extractNameFromSnapshot(task, mail);
-                        target.setText(resolved);
-                    }
+                .addOnCompleteListener(task -> {
+                    String resolved = extractNameFromSnapshot(task, mail);
+                    target.setText(resolved);
                 });
     }
 

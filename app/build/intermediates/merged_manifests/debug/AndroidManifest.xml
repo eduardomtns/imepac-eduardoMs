@@ -44,7 +44,8 @@
             android:exported="false" />
         <activity
             android:name="br.com.faculdade.appandroidstudio.MainActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:theme="@style/Theme.FrostCream.Main" />
         <activity
             android:name="br.com.faculdade.appandroidstudio.FormLogin"
             android:exported="true" >

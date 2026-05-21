@@ -1,106 +1,118 @@
 [
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_pedidos.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_pedidos.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_top_produto.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_top_produto.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/activity_main.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/activity_main.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\dialog_form_cliente.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\dialog_form_cliente.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_pedido_resumo.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_pedido_resumo.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_produto_admin.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_produto_admin.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_carrinho_line.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_carrinho_line.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_estoque_row.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_estoque_row.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/dialog_form_produto.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/dialog_form_produto.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_despesa_row.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_despesa_row.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_estoque.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_estoque.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_cliente_row.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_cliente_row.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_despesa_row.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_despesa_row.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\dialog_form_produto.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\dialog_form_produto.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_vendas.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_vendas.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_carrinho.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_carrinho.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_pedido_card.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_pedido_card.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_mais.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_mais.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_carrinho.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_carrinho.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_clientes.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_clientes.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/activity_tela_principal.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/activity_tela_principal.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\dialog_input_qtd.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\dialog_input_qtd.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_produto_pdv.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_produto_pdv.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\activity_form_login.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\activity_form_login.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_produto_admin.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_produto_admin.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\activity_tela_principal.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\activity_tela_principal.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/dialog_form_despesa.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/dialog_form_despesa.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_financeiro.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_financeiro.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/dialog_input_qtd.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/dialog_input_qtd.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_produtos.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_produtos.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_top_produto.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_top_produto.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_produto_pdv.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_produto_pdv.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_produtos.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_produtos.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_pedido_resumo.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_pedido_resumo.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_estoque_row.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_estoque_row.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\dialog_checkout.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\dialog_checkout.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_clientes.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_clientes.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_pedidos.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_pedidos.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/dialog_checkout.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/dialog_checkout.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_carrinho_line.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_carrinho_line.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/item_cliente_row.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/item_cliente_row.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\activity_main.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_mais.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_mais.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_estoque.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_estoque.xml"
     },
     {
         "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/activity_form_login.xml",
         "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/activity_form_login.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/fragment_financeiro.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/fragment_financeiro.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\dialog_form_despesa.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\dialog_form_despesa.xml"
     },
     {
-        "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/dialog_form_cliente.xml",
-        "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/dialog_form_cliente.xml"
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\fragment_vendas.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\fragment_vendas.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\toolbar_brand.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\toolbar_brand.xml"
     },
     {
         "merged": "br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:/layout/activity_form_cadastro.xml",
         "source": "br.com.faculdade.appandroidstudio.app-main-54:/layout/activity_form_cadastro.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\item_pedido_card.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\item_pedido_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-mergeDebugResources-51:\\layout\\activity_form_cadastro.xml",
+        "source": "C:\\Users\\srhon\\.gradle\\daemon\\8.2\\br.com.faculdade.appandroidstudio.app-main-54:\\layout\\activity_form_cadastro.xml"
     }
 ]

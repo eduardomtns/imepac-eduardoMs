@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-35:12
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-35:12
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:1-36:12
 MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\srhon\.gradle\caches\transforms-3\89ca513391db7107ca1eb9db18066f25\transformed\viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.firebase:firebase-analytics:21.6.1] C:\Users\srhon\.gradle\caches\transforms-3\711882670cda5c5e9ff056cb1c20d91b\transformed\firebase-analytics-21.6.1\AndroidManifest.xml:2:1-9:12
 MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\srhon\.gradle\caches\transforms-3\ea1d5089ce76f124bd8a288a1ad305b7\transformed\firebase-auth-22.3.1\AndroidManifest.xml:17:1-75:12
@@ -91,18 +91,18 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\srhon\.
 MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\srhon\.gradle\caches\transforms-3\6017c4f97ba695d1ac056c63aa4d5c07\transformed\grpc-android-1.57.2\AndroidManifest.xml:2:1-9:12
 MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\srhon\.gradle\caches\transforms-3\3f230ff16d847417698b4a9b2b44f459\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
 	package
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 	xmlns:tools
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:3:5-51
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:2:11-69
 application
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:5:5-33:19
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:5:5-33:19
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:5:5-34:19
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:5:5-34:19
 MERGED from [com.google.firebase:firebase-analytics:21.6.1] C:\Users\srhon\.gradle\caches\transforms-3\711882670cda5c5e9ff056cb1c20d91b\transformed\firebase-analytics-21.6.1\AndroidManifest.xml:7:5-20
 MERGED from [com.google.firebase:firebase-analytics:21.6.1] C:\Users\srhon\.gradle\caches\transforms-3\711882670cda5c5e9ff056cb1c20d91b\transformed\firebase-analytics-21.6.1\AndroidManifest.xml:7:5-20
 MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\srhon\.gradle\caches\transforms-3\ea1d5089ce76f124bd8a288a1ad305b7\transformed\firebase-auth-22.3.1\AndroidManifest.xml:28:5-73:19
@@ -164,65 +164,67 @@ MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\srhon\.g
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\srhon\.gradle\caches\transforms-3\973ab20d6f605b1690ae12173d88b371\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\srhon\.gradle\caches\transforms-3\973ab20d6f605b1690ae12173d88b371\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.9.0] C:\Users\srhon\.gradle\caches\transforms-3\74b14a0962440d6438ca68ae7c367869\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:12:9-35
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:12:9-35
 	android:label
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:10:9-41
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:10:9-41
 	android:fullBackupContent
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:8:9-54
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:8:9-54
 	android:roundIcon
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:11:9-54
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:11:9-54
 	tools:targetApi
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:14:9-29
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:14:9-29
 	android:icon
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:9:9-43
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:9:9-43
 	android:allowBackup
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:6:9-35
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:6:9-35
 	android:theme
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:13:9-54
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:13:9-54
 	android:dataExtractionRules
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:7:9-65
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:7:9-65
 activity#br.com.faculdade.appandroidstudio.TelaPrincipal
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:15:9-17:40
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:15:9-17:40
 	android:exported
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:17:13-37
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:17:13-37
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:16:13-42
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:16:13-42
 activity#br.com.faculdade.appandroidstudio.FormCadastro
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:18:9-20:40
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:18:9-20:40
 	android:exported
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:20:13-37
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:20:13-37
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:19:13-41
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:19:13-41
 activity#br.com.faculdade.appandroidstudio.MainActivity
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:21:9-23:40
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:21:9-24:60
 	android:exported
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:23:13-37
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:23:13-37
+	android:theme
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:24:13-57
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:22:13-41
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:22:13-41
 activity#br.com.faculdade.appandroidstudio.FormLogin
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:24:9-32:20
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:25:9-33:20
 	android:exported
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:26:13-36
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:27:13-36
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:25:13-38
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:26:13-38
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:27:13-31:29
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:28:13-32:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:28:17-69
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:29:17-69
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:28:25-66
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:29:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:30:17-77
+ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:31:17-77
 	android:name
-		ADDED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml:30:27-74
+		ADDED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml:31:27-74
 uses-sdk
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
-INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\srhon\.gradle\caches\transforms-3\89ca513391db7107ca1eb9db18066f25\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
 MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\srhon\.gradle\caches\transforms-3\89ca513391db7107ca1eb9db18066f25\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
 MERGED from [com.google.firebase:firebase-analytics:21.6.1] C:\Users\srhon\.gradle\caches\transforms-3\711882670cda5c5e9ff056cb1c20d91b\transformed\firebase-analytics-21.6.1\AndroidManifest.xml:5:5-44
@@ -398,9 +400,9 @@ MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\srh
 	tools:overrideLibrary
 		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\srhon\.gradle\caches\transforms-3\ea1d5089ce76f124bd8a288a1ad305b7\transformed\firebase-auth-22.3.1\AndroidManifest.xml:23:9-61
 	android:targetSdkVersion
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from C:\Users\srhon\Desktop\imepac-eduardoMs\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\srhon\Downloads\imepac-eduardoMs\app\src\main\AndroidManifest.xml
 uses-permission#android.permission.INTERNET
 ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\srhon\.gradle\caches\transforms-3\ea1d5089ce76f124bd8a288a1ad305b7\transformed\firebase-auth-22.3.1\AndroidManifest.xml:25:5-67
 MERGED from [com.google.firebase:firebase-firestore:24.11.0] C:\Users\srhon\.gradle\caches\transforms-3\51ec8887907ee822f1f5b4235fd27cb3\transformed\firebase-firestore-24.11.0\AndroidManifest.xml:11:5-67

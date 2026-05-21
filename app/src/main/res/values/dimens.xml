@@ -9,4 +9,5 @@
     <dimen name="profile_avatar_ring">168dp</dimen>
     <dimen name="profile_header_height">188dp</dimen>
     <dimen name="main_logo_box">88dp</dimen>
+    <dimen name="toolbar_logo_size">32dp</dimen>
 </resources>
